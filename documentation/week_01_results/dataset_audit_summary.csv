@@ -1,0 +1,21 @@
+Metric,Value
+Dataset,Indiana University Chest X-Ray
+Modality,Chest X-Ray
+Total Image Files,7470
+Total Report Records,3851
+Total Projection Records,7466
+Unique Report Studies,3851
+Unique Proxy Patients,3851
+Duplicate Report Rows,0
+Duplicate Projection Rows,0
+Invalid Report IDs,0
+Invalid Projection IDs,0
+Unlisted Images,4
+Unique MeSH Annotations,1681
+Missing Finding Label Records,0
+Unmatched or Invalid Records,40
+Valid Pair Records,7426
+Unique Valid Paired Images,7426
+Valid Paired Studies,3826
+Image Pairing Rate (%),99.41
+Report Availability (%),99.35

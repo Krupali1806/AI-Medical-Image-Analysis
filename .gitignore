@@ -1,0 +1,36 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Medical dataset
+dataset/
+
+# Trained models
+models/
+
+# Local audit outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Compressed datasets
+*.zip
+*.tgz
+*.tar.gz

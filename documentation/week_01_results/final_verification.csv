@@ -1,0 +1,12 @@
+Verification,Passed,Status
+Valid pairs available,True,PASS
+Patient IDs available,True,PASS
+Study IDs available,True,PASS
+Image paths available,True,PASS
+Report paths available,True,PASS
+No duplicate valid images,True,PASS
+All images valid,True,PASS
+All reports available,True,PASS
+Manifest file created,True,PASS
+Audit summary created,True,PASS
+Unmatched audit created,True,PASS
