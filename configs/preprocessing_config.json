@@ -1,0 +1,104 @@
+{
+    "config_version": "1.0",
+    "dataset": {
+        "name": "IU X-Ray",
+        "modality": "Chest X-Ray",
+        "supported_projections": [
+            "Frontal",
+            "Lateral"
+        ]
+    },
+    "input": {
+        "image_format": "PNG",
+        "image_mode": "L",
+        "data_type": "uint8",
+        "channels": 1,
+        "bit_depth": 8,
+        "pixel_range": [
+            0,
+            255
+        ]
+    },
+    "resize": {
+        "default_resolution": 448,
+        "supported_resolutions": [
+            224,
+            448
+        ],
+        "preserve_aspect_ratio": true,
+        "resampling_method": "LANCZOS",
+        "allow_cropping": false,
+        "allow_stretching": false
+    },
+    "padding": {
+        "enabled": true,
+        "method": "constant",
+        "position": "center",
+        "value": 0
+    },
+    "normalization": {
+        "enabled": true,
+        "method": "divide_by_255",
+        "factor": 255.0,
+        "output_dtype": "float32",
+        "output_range": [
+            0.0,
+            1.0
+        ]
+    },
+    "orientation": {
+        "preserve_original": true,
+        "horizontal_flip": false,
+        "vertical_flip": false,
+        "rotation": false,
+        "geometric_distortion": false
+    },
+    "augmentation": {
+        "enabled_by_default": false,
+        "training_only": true,
+        "allowed_transforms": [
+            "gamma"
+        ],
+        "gamma_factors": [
+            0.95,
+            1.05
+        ],
+        "gamma_formula": "pixel ** factor",
+        "brightness_enabled": false,
+        "contrast_enabled": false,
+        "preserve_padding": true,
+        "clip_range": [
+            0.0,
+            1.0
+        ]
+    },
+    "pipeline_modes": {
+        "train": {
+            "allow_augmentation": true
+        },
+        "validation": {
+            "allow_augmentation": false
+        },
+        "test": {
+            "allow_augmentation": false
+        },
+        "inference": {
+            "allow_augmentation": false
+        }
+    },
+    "reproducibility": {
+        "random_seed": 42,
+        "deterministic_baseline": true,
+        "preserve_original_files": true
+    },
+    "output": {
+        "data_type": "float32",
+        "channels": 1,
+        "array_format": "HW",
+        "pixel_range": [
+            0.0,
+            1.0
+        ],
+        "return_content_mask": true
+    }
+}

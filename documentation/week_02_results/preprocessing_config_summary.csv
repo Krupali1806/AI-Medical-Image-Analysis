@@ -1,0 +1,21 @@
+Parameter,Value
+Dataset,IU X-Ray
+Modality,Chest X-Ray
+Input Format,PNG
+Input Data Type,uint8
+Default Resolution,448
+Supported Resolutions,"[224, 448]"
+Resampling Method,LANCZOS
+Aspect Ratio Preserved,True
+Padding Value,0
+Padding Position,center
+Normalization Factor,255.0
+Output Data Type,float32
+Output Pixel Range,"[0.0, 1.0]"
+Orientation Preserved,True
+Default Augmentation,False
+Allowed Augmentation,['gamma']
+Gamma Factors,"[0.95, 1.05]"
+Training Only Augmentation,True
+Random Seed,42
+Preserve Original Files,True

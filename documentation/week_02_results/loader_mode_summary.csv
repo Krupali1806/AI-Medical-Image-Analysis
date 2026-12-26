@@ -1,0 +1,9 @@
+Mode,Resolution,Total_Tests,Passed,Failed,Status
+inference,224,10,10,0,PASS
+inference,448,10,10,0,PASS
+test,224,10,10,0,PASS
+test,448,10,10,0,PASS
+train,224,10,10,0,PASS
+train,448,10,10,0,PASS
+validation,224,10,10,0,PASS
+validation,448,10,10,0,PASS
